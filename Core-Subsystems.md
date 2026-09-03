@@ -4,7 +4,7 @@
 The Orchestrator drives the closed-loop intelligence cycle: **Reconnaissance ➔ Planning ➔ Execution ➔ Analysis ➔ Feedback**. It schedules execution steps into parallel waves bounded by strict concurrency limits.
 
 ## 2. The Planner (`core/planner.py`)
-Transforms raw intelligence feeds into a structured, dependency-aware execution plan. It automatically prioritizes discovery before deep reconnaissance and exfiltration.
+Transforms raw intelligence feeds into a structured, dependency-aware execution plan. It automatically prioritizes discovery before deeper reconnaissance and data collection.
 
 ## 3. Secure Transactional WAL (`core/wal.py`)
 To prevent data loss during sudden crashes or terminations, HELIOS-NET employs a Write-Ahead Log featuring:
